@@ -8,3 +8,5 @@ test('login with valid credentials', async ({ page }) => {
     await expect(page).toHaveURL(/inventory.html/);
     await expect(page.locator('[data-test="title"]')).toHaveText('Products');
 });
+
+// Git branch practice - login test enhancement
